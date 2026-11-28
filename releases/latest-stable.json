@@ -1,10 +1,10 @@
 {
-  "version": "1.12.35",
+  "version": "1.12.36",
   "channel": "stable",
   "platform": "windows-x64",
   "installer": true,
-  "download_url": "https://github.com/typchris/QGuard-Downloads/releases/download/windows-v1.12.35/QGuard-Windows-1.12.35.msi",
-  "sha256": "9011bc4b3d65e2b9ca188cd61bfd7661a14602644052b7a8da563ae5323b4fd4",
-  "size": 135119564,
-  "notes": "Cleaner location history with grouped nearby reports and a compact timeline. Improved app logos and friendly app names. Install the complete Windows package."
+  "download_url": "https://github.com/typchris/QGuard-Downloads/releases/download/windows-v1.12.36/QGuard-Windows-1.12.36.msi",
+  "sha256": "0bb319e52ec31bd100800677edc6d05d7bed477efadf49aa717f16f2f13a7f34",
+  "size": 135283380,
+  "notes": "Larger location-history map, responsive stop controls and clearer times. Dashboard map size is unchanged. Install the complete Windows package."
 }
