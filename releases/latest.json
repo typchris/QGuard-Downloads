@@ -1,10 +1,10 @@
 {
-  "version": "1.12.36",
+  "version": "1.12.37",
   "channel": "stable",
   "platform": "windows-x64",
   "installer": true,
-  "download_url": "https://github.com/typchris/QGuard-Downloads/releases/download/windows-v1.12.36/QGuard-Windows-1.12.36.msi",
-  "sha256": "0bb319e52ec31bd100800677edc6d05d7bed477efadf49aa717f16f2f13a7f34",
-  "size": 135283380,
-  "notes": "Larger location-history map, responsive stop controls and clearer times. Dashboard map size is unchanged. Install the complete Windows package."
+  "download_url": "https://github.com/typchris/QGuard-Downloads/releases/download/windows-v1.12.37/QGuard-Windows-1.12.37.msi",
+  "sha256": "9ad170fcb9c9878f9a6272c607c9593be69584ccf9a3777dcfaa981a9db6822a",
+  "size": 135332544,
+  "notes": "Verified updates open setup automatically. Setup checks administrator access, closes the old app and restarts QGuard after a successful upgrade. Checks run at startup and every two days. Your Access Password is required."
 }
