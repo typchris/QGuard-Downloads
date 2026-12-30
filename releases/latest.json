@@ -1,10 +1,10 @@
 {
-  "version": "1.12.41",
+  "version": "1.12.42",
   "channel": "stable",
   "platform": "windows-x64",
   "installer": true,
-  "download_url": "https://github.com/typchris/QGuard-Downloads/releases/download/windows-v1.12.41/QGuard-Windows-1.12.41.msi",
-  "sha256": "46d3f74fc2763e070633ba248b2639ce09c15af0e0aa753536b36de5068e47fb",
-  "size": 135385788,
-  "notes": "Family Activity keeps the selected device when you scroll or refresh. Place alerts show arrivals and departures. The schedule app picker now includes app icons. Setup may ask for your QGuard Access Password. This installer is unsigned."
+  "download_url": "https://github.com/typchris/QGuard-Downloads/releases/download/windows-v1.12.42/QGuard-Windows-1.12.42.msi",
+  "sha256": "6e6bf7d6ab20dc9ef21a88f56db09b84d16e48e928bfccb3028818f282e56be8",
+  "size": 135369412,
+  "notes": "The Control Center now reopens automatically after an interactive upgrade. Your settings and Windows startup preference are preserved. Setup may ask for your QGuard Access Password. This installer is unsigned."
 }
