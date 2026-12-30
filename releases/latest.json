@@ -1,10 +1,10 @@
 {
-  "version": "1.12.37",
+  "version": "1.12.41",
   "channel": "stable",
   "platform": "windows-x64",
   "installer": true,
-  "download_url": "https://github.com/typchris/QGuard-Downloads/releases/download/windows-v1.12.37/QGuard-Windows-1.12.37.msi",
-  "sha256": "9ad170fcb9c9878f9a6272c607c9593be69584ccf9a3777dcfaa981a9db6822a",
-  "size": 135332544,
-  "notes": "Verified updates open setup automatically. Setup checks administrator access, closes the old app and restarts QGuard after a successful upgrade. Checks run at startup and every two days. Your Access Password is required."
+  "download_url": "https://github.com/typchris/QGuard-Downloads/releases/download/windows-v1.12.41/QGuard-Windows-1.12.41.msi",
+  "sha256": "46d3f74fc2763e070633ba248b2639ce09c15af0e0aa753536b36de5068e47fb",
+  "size": 135385788,
+  "notes": "Family Activity keeps the selected device when you scroll or refresh. Place alerts show arrivals and departures. The schedule app picker now includes app icons. Setup may ask for your QGuard Access Password. This installer is unsigned."
 }
